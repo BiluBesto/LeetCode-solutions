@@ -1,5 +1,6 @@
 class Solution:
     def findFarmland(self, land: list[list[int]]) -> list[list[int]]:
+        flag = True
         for i in range(len(land)):
             if 1 in land[i]:
                 flag = False
