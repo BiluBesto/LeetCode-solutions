@@ -1,0 +1,16 @@
+class Solution:
+    def findDifference(self, nums1: list[int], nums2: list[int]) -> list[list[int]]:
+        ans1 = []
+        ans2 = []
+        for i in nums1:
+            if i not in nums2 and i not in ans1:
+                ans1.append(i)
+        for i in nums2:
+            if i not in nums1 and i not in ans2:
+                ans2.append(i)
+
+        return [ans1,ans2]
+
+# Synced seamlessly with LeetHub Pro
+# Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+# Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
