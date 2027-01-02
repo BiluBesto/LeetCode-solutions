@@ -1,12 +1,9 @@
 class Solution:
     def thousandSeparator(self, n: int) -> str:
         s = str(n)
-        if len(s)<4:
-            return s
-        news = ""
-        for i in range(len(s),-1,-3):
-            print(i)
-        return news
+        s = s[::-1]
+        res = '.'.join(s[i:i+3] for i in range(0,len(s),3))
+        return res[::-1]
 
 # Synced seamlessly with LeetHub Pro
 # Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
